@@ -124,8 +124,6 @@ This project is part of my Python learning journey, focusing on:
 
 ## 👨‍💻 Author
 
-Jorge Luis Oficial López
-Senior Software Engineer
-Developed as a personal Python project to practice software development concepts and game programming.
-
-
+- Jorge Luis Oficial López
+- Senior Software Engineer
+- Developed as a personal Python project to practice software development concepts and game programming.
