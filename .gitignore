@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+files/high_score.txt
 
 # C extensions
 *.so
